@@ -1901,6 +1901,7 @@ const PRODUTOS = [
         precoPrazo: 107.9,
         precoVista: 107.9,
         precoOferta: 66.0,
+        esgotado: true,
         parcelas: 2,
         coberturaMin: 4.5,
         coberturaMax: 4.5,
