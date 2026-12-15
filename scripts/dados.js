@@ -108,7 +108,7 @@ const CONFIG = {
   /* Data do relatório da loja de onde saíram preço E quantidade. Aparece no
      rodapé. Atualize junto com os preços: é por ela que o cliente sabe o
      quanto confiar no selo ESGOTADO. */
-  atualizadoEm: "14/12/2026",
+  atualizadoEm: "15/12/2026",
   dadosDeExemplo: false,
   limiteComparacao: 4,
   condicaoVista: "dinheiro, débito ou Pix",
@@ -3356,6 +3356,7 @@ const PRODUTOS = [
         precoPrazo: 109.0,
         precoVista: 99.0,
         precoOferta: null,
+        esgotado: true,
         parcelas: 2,
         coberturaMin: 0.67,
         coberturaMax: 0.67,
